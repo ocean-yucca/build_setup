@@ -1,13 +1,13 @@
 import setuptools
 from pathlib import Path
- 
+
 def read_requirements(filename="requirements.txt"):
     return [
         line.strip()
         for line in Path(filename).read_text().splitlines()
         if line.strip() and not line.startswith("#")
     ]
- 
+
 setuptools.setup(
     # project information
     name='linlangleyprime', # project name, a unique name for PyPI, used for pip install/uninstall
@@ -35,7 +35,7 @@ setuptools.setup(
     # executable script
     entry_points={
         "console_scripts": [
-            "primegen = generator:main",
+            "primegen = primepackage.generator:main",
         ]
     },
 

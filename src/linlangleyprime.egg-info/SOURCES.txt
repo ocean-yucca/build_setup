@@ -10,6 +10,7 @@ src/linlangleyprime.egg-info/entry_points.txt
 src/linlangleyprime.egg-info/requires.txt
 src/linlangleyprime.egg-info/top_level.txt
 src/primepackage/__init__.py
+src/primepackage/generator.py
 src/primepackage/primeio.py
 src/primepackage/primemodule.py
 test/test_is_prime.py

@@ -1,2 +1,2 @@
 [console_scripts]
-primegen = generator:main
+primegen = primepackage.generator:main

@@ -1,4 +1,4 @@
-Metadata-Version: 2.4
+Metadata-Version: 2.1
 Name: linlangleyprime
 Version: 0.5
 Summary: Demo for building a Python project
@@ -28,19 +28,6 @@ Provides-Extra: build
 Requires-Dist: build; extra == "build"
 Provides-Extra: publish
 Requires-Dist: twine; extra == "publish"
-Dynamic: author
-Dynamic: author-email
-Dynamic: classifier
-Dynamic: description
-Dynamic: description-content-type
-Dynamic: home-page
-Dynamic: license
-Dynamic: license-file
-Dynamic: project-url
-Dynamic: provides-extra
-Dynamic: requires-dist
-Dynamic: requires-python
-Dynamic: summary
 
 This is a simple example package. You can use
 [Github-flavored Markdown](https://guides.github.com/features/mastering-markdown/)
